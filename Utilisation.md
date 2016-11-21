@@ -5,6 +5,9 @@
 # Utilisation
 
 * Le champs présent en haut à gauche permet de faire un filtre sur les éléments à rechercher. Sans celui-ci, la recherche est bloquée.
+
+![](https://i.imgur.com/nxFmbMY.png)
+
 * Une fois renseigné, vous aurez une liste d'éléments représentant les enregistrements DNS retournés. Les cases présentes en face de chaque nom permettent de sélectionneur plusieurs éléments dans la liste. Une jeu de couleurs (vert/rouge) permet également de savoir le statut de l'ordinateur (en ligne/hors ligne).
 * Afin d'établir la connexion SSH, vous devez également spécifier l'utilisateur et le mot de passe à utiliser.
 * Vous pouvez ensuite taper votre ou vos commandes dans la zone de texte présent sur la droite.
